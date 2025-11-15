@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Змійка — плавний рух</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Змійка</h1>
+    </header>
+
+    <section class="game-area">
+      <div class="left-panel">
+        <div id="gameContainer" class="game-container" aria-label="Поле гри"></div>
+
+        <div class="controls">
+          <button id="startBtn" class="btn primary">Start</button>
+          <button id="pauseBtn" class="btn" disabled>Pause</button>
+          <button id="restartBtn" class="btn" disabled>↺ Restart</button>
+        </div>
+
+        <div class="info">
+          <div id="score" class="score">Рахунок: 0</div>
+          <div id="record" class="record">Рекорд: 0</div>
+        </div>
+      </div>
+
+      <aside class="right-panel">
+        <h3>Історія ігор</h3>
+        <ul id="historyList" class="history"></ul>
+        <div class="tips">
+          <h4>Поради</h4>
+          <ul>
+            <li>Start — почати гру.</li>
+            <li>Pause — поставити на паузу.</li>
+            <li>Restart — почати заново.</li>
+            <li>Збирай яблука — вони дають 1 очко.</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
